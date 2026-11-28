@@ -11,7 +11,7 @@ on:
     paths:
       - "sources.txt"
       - "config.json"
-      - "backup/**"
+      - "backups/**"
 
 permissions:
   contents: write   # Bot playlist-i yeniləyə bilsin deyə lazımdır. Silsən: bot commit edə bilməz, xəta verir.
