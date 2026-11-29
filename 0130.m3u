@@ -210,7 +210,7 @@ https://stream8.cinerama.uz/1235/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киносемья
 http://flussonic.izone.az:80/kinosemya/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",КиноTv
-http://185.121.1.163:8083/KinoTV/index.m3u8
+http://flussonic.izone.az:80/kinotv/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",.black
 http://85.117.61.84/black/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киносат
