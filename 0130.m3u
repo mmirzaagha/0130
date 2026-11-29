@@ -59,7 +59,7 @@ http://erlyvideo.izone.az:80/cbcsporthd/index.m3u8
 http://flussonic.izone.az:80/idmanaz/index.m3u8
 
 # 👶 UŞAQ
-#EXTINF:-1 tvg-id="ext" tvg-name="TRT COCUK DIYANET" group-title="👶 Uşaq",Günəş ARB
+#EXTINF:-1 tvg-id="ext" tvg-name="Günəş ARB" group-title="👶 Uşaq",Günəş ARB
 http://flussonic.izone.az:80/arbgunesh/index.m3u8
 
 # 🧠 SƏNƏDLİ
@@ -149,6 +149,8 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_480p.m3u8
 https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-id="ext" tvg-name="TRT COCUK DIYANET" group-title="👶 Uşaq",TRT COCUK DIYANET
 https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
+#EXTINF:-1 tvg-id="ext" tvg-name="TRT COCUK DIYANET" group-title="👶 Uşaq",Cartoon Network Turkiye
+http://flussonic.izone.az:80/cartoonnetworkturk/index.m3u8
 #EXTINF:-1 tvg-id="ext" tvg-name="CAILLOU" group-title="👶 Uşaq",CAILLOU
 https://catcast.ismailturret.workers.dev/fanatikkidscaillou.m3u8
 
@@ -181,6 +183,8 @@ http://flussonic.izone.az:80/mir/index.m3u8
 # 🎬 FİLM
 #EXTINF:-1 group-title="🎬 Film",Мужское кино
 http://flussonic.izone.az:80/mkino/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",Мужское кино International
+https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv2
 #EXTINF:-1 group-title="🎬 Film",Киноxит
 http://flussonic.izone.az:80/kinoxit/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Kinomiks
@@ -188,27 +192,31 @@ http://flussonic.izone.az:80/kinomiks/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",КИНОПОКАЗ
 https://stream8.cinerama.uz/1057/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="🎬 Film",Кинопремьера
-http://185.121.1.163:8083/Kinopremyera/index.m3u8
+http://erlyvideo.izone.az:80/kinopremerahd/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киносвидание
-https://stream8.cinerama.uz/1203/tracks-v1a1/mono.m3u8
+http://flussonic.izone.az:80/kinosvidanie/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",viju+ Megahit
 http://erlyvideo.izone.az/VIPMegahitHD/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",viju+ Premiere HD (1080p)
-https://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
+http://erlyvideo.izone.az/VIPPremiereHD/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",viju TV1000 Action
-https://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
+http://flussonic.izone.az:80/tv1000action/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киноужас
 https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv2
 #EXTINF:-1 group-title="🎬 Film",КИНОКОМЕДИЯ
-https://stream8.cinerama.uz/1232/tracks-v1a1/mono.m3u8
+http://flussonic.izone.az:80/kinokomedia/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",КИНОСЕРИЯ
 https://stream8.cinerama.uz/1235/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🎬 Film",Киносемья
+http://flussonic.izone.az:80/kinosemya/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",КиноTv
+http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",.black
 http://85.117.61.84/black/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киносат
 http://185.121.1.163:8083/Kinoman/index.m3u8
-#EXTINF:-1 group-title="🎬 Film",КиноTv
-http://185.121.1.163:8083/KinoTV/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",Еврокино
+http://flussonic.izone.az:80/eurokino/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Cinema
 https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="🎬 Film",Viasat Epic Drama
@@ -221,6 +229,10 @@ http://185.76.10.53:8080/srv5/mosfilm/tracks-v1a1/mono.m3u8?cid=144&did=5366158&
 http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 tvg-id="Discovery" group-title="🎬 Film",Hollywood
 https://stream8.cinerama.uz/1443/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🎬 Film",Amedia 
+http://flussonic.izone.az:80/amedia1/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",Amedia 2
+http://flussonic.izone.az:80/amedia2/index.m3u8
 
 
 
@@ -253,17 +265,19 @@ http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="Зоопарк" group-title="🧠 Sənədli",Animal Planet HD
 http://vipl.one/hls/28u6ktvdax/295.m3u8
 #EXTINF:-1 tvg-id="Viju nature" group-title="🧠 Sənədli",Viju nature
-https://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
+http://flussonic.izone.az:80/viasatnature/index.m3u8
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",Viju explore
 https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",Viasat History
-https://stream8.cinerama.uz/1046/tracks-v1a1/mono.m3u8
+http://flussonic.izone.az:80/viasathistory/index.m3u8
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",Discovery Channel
 http://mfe02.cliptv.az/dash/Discovery_Channel_HDqwer456y.ism/playlist.mpd
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",National Geographic
 https://stream8.cinerama.uz/1041/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TLC" group-title="🧠 Sənədli",TLC
 http://vipl.one/hls/28u6ktvdax/169.m3u8
+#EXTINF:-1 tvg-id="TLC" group-title="🧠 Sənədli",Живая Планета
+http://flussonic.izone.az:80/jivayaplaneta/index.m3u8
 
 # ==================================================
 # QEYD
