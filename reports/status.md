@@ -1,13 +1,13 @@
 # Playlist statusu
 
-Son yoxlama: **2026-11-28 19:30 UTC**
+Son yoxlama: **2026-11-29 11:44 UTC**
 
-- Cəmi: **107**  
-- İşləyir: **50**  
-- Gözləmədə (ilk uğursuzluq): **1**  
+- Cəmi: **100**  
+- İşləyir: **35**  
+- Gözləmədə (ilk uğursuzluq): **0**  
 - Bu dəfə əvəz olundu: **0**  
 - Əvəzi tapılmadı: **0**  
-- Yoxlanmadı (AZ/TR linki, yoxlayıcı ölkəsi: US): **56**
+- Yoxlanmadı (AZ/TR linki, yoxlayıcı ölkəsi: US): **65**
 
 
 ## Ağır, yüngül alternativi tapılmadı (zəif internetdə tutula bilər)
@@ -16,7 +16,3 @@ Son yoxlama: **2026-11-28 19:30 UTC**
 - viju+ Premiere HD (1080p) — 1080p
 - Dom kino Premium HD (1080p) — 1080p
 - BRIDGE Deluxe HD — 1080p
-
-## Gözləmədə (növbəti yoxlamada yenə işləməsə əvəz olunacaq)
-
-- ТВ Спорт HD — HTTP 503
