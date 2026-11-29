@@ -166,7 +166,7 @@ https://catcast.ismailturret.workers.dev/fanatikprimeEdStafford.m3u8
 # ⭐ ƏSAS
 #EXTINF:-1 tvg-id="ntv" group-title="⭐ Əsas",РЕН ТВ
 http://flussonic.izone.az:80/rentv/index.m3u8
-#EXTINF:-1 tvg-id="ntv" group-title="⭐ Əsas",ТВ-3
+#EXTINF:0 type="stream" channelId="8" group-title="⭐ Əsas", ТВ-3
 http://flussonic.izone.az:80/tv3/mono.m3u8
 #EXTINF:-1 tvg-id="ntv" group-title="⭐ Əsas",СТС
 http://flussonic.izone.az:80/ctc/index.m3u8
