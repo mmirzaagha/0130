@@ -206,7 +206,8 @@ https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv2
 #EXTINF:-1 group-title="🎬 Film",КИНОКОМЕДИЯ
 http://flussonic.izone.az:80/kinokomedia/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",КИНОСЕРИЯ
-https://stream8.cinerama.uz/1235/tracks-v1a1/mono.m3u8
+#EXTGRP:Кино
+https://flussonic.mkpnet.ru/tv-0d68bd6ff79ee87d/video.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киносемья
 http://flussonic.izone.az:80/kinosemya/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",КиноTv
@@ -218,7 +219,7 @@ http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Еврокино
 http://flussonic.izone.az:80/eurokino/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Cinema
-https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
+http://85.117.61.84/cinema/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Viasat Epic Drama
 http://195.189.60.253/118/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Dom kino Premium HD (1080p)
@@ -275,7 +276,7 @@ http://flussonic.izone.az:80/viasathistory/index.m3u8
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",Discovery Channel
 http://mfe02.cliptv.az/dash/Discovery_Channel_HDqwer456y.ism/playlist.mpd
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",National Geographic
-https://stream8.cinerama.uz/1041/tracks-v1a1/mono.m3u8
+http://tinyurl.com/ykksxsbw
 #EXTINF:-1 tvg-id="TLC" group-title="🧠 Sənədli",TLC
 http://vipl.one/hls/28u6ktvdax/169.m3u8
 #EXTINF:-1 tvg-id="TLC" group-title="🧠 Sənədli",Живая Планета
