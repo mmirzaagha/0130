@@ -1,22 +1,23 @@
 # Playlist statusu
 
-Son yoxlama: **2026-11-30 13:17 UTC**
+Son yoxlama: **2026-12-01 05:40 UTC**
 
 - Cəmi: **108**  
 - İşləyir: **25**  
-- Gözləmədə (ilk uğursuzluq): **6**  
-- Bu dəfə əvəz olundu: **0**  
+- Gözləmədə (ilk uğursuzluq): **1**  
+- Bu dəfə əvəz olundu: **4**  
 - Əvəzi tapılmadı: **0**  
 - Yoxlanmadı (AZ/TR linki, yoxlayıcı ölkəsi: US): **77**
 
 
-## Yüngül variantla əvəz olunanlar (keyfiyyət)
+## Əvəz olunanlar
 
-| Kanal | Əvvəl | İndi | Mənbə |
-|---|---|---|---|
-| КИНОСЕРИЯ | 1080p | 576p (tək) | https://raw.githubusercontent.com/itspec85/New/refs/heads/main/TV.m3u |
-| Cinema | 1080p | 576p (tək) | https://iptv.org.ua/iptv/avto-full.m3u |
-| National Geographic | 1080p | 360p (adaptive) | https://raw.githubusercontent.com/Jasser293/MyList/refs/heads/main/list |
+| Kanal | Yeni link | Mənbə |
+|---|---|---|
+| Кинопремьера | `https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8` | https://iptv.org.ua/iptv/avto-full.m3u |
+| Киноужас | `http://195.64.140.147:10043/43` | https://iptv.org.ua/iptv/avto-full.m3u |
+| Dom kino Premium HD (1080p) | `http://185.76.10.53:8080/srv5/dom_kino_premium/tracks-v1a1/mono.m3u8?c` | https://iptv.org.ua/iptv/avto-full.m3u |
+| НАШЕ НОВОЕ КИНО | `http://185.46.16.239:8000/Nickelodeon` | https://iptv.org.ua/iptv/avto-full.m3u |
 
 ## Ağır, yüngül alternativi tapılmadı (zəif internetdə tutula bilər)
 
@@ -26,9 +27,4 @@ Son yoxlama: **2026-11-30 13:17 UTC**
 
 ## Gözləmədə (növbəti yoxlamada yenə işləməsə əvəz olunacaq)
 
-- Мужское кино International — HTTP 403
-- Кинопремьера — ReadTimeout
-- Киноужас — HTTP 403
-- Dom kino Premium HD (1080p) — HTTP 403
-- НАШЕ НОВОЕ КИНО — ReadTimeout
-- ТВ Спорт HD — HTTP 503
+- Мосфильм. Золотая коллекция — HTTP 403
