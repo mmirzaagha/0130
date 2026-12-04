@@ -1,6 +1,6 @@
 # Playlist statusu
 
-Son yoxlama: **2026-12-03 11:11 UTC**
+Son yoxlama: **2026-12-04 08:44 UTC**
 
 - Cəmi: **107**  
 - İşləyir: **29**  
@@ -19,4 +19,4 @@ Son yoxlama: **2026-12-03 11:11 UTC**
 
 ## Gözləmədə (növbəti yoxlamada yenə işləməsə əvəz olunacaq)
 
-- ТВ Спорт HD — HTTP 503
+- Киноужас — ConnectTimeout
