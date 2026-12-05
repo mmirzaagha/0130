@@ -1,20 +1,20 @@
 # Playlist statusu
 
-Son yoxlama: **2026-12-04 17:51 UTC**
+Son yoxlama: **2026-12-05 11:42 UTC**
 
 - Cəmi: **107**  
-- İşləyir: **29**  
+- İşləyir: **30**  
 - Gözləmədə (ilk uğursuzluq): **0**  
-- Bu dəfə əvəz olundu: **1**  
+- Bu dəfə əvəz olundu: **0**  
 - Əvəzi tapılmadı: **0**  
 - Yoxlanmadı (AZ/TR linki, yoxlayıcı ölkəsi: US): **77**
 
 
-## Əvəz olunanlar
+## Yüngül variantla əvəz olunanlar (keyfiyyət)
 
-| Kanal | Yeni link | Mənbə |
-|---|---|---|
-| Киноужас | `http://s2.00x00.es/10186/index.m3u8?token=0C0BB8C458E3` | https://iptv.org.ua/iptv/avto-full.m3u |
+| Kanal | Əvvəl | İndi | Mənbə |
+|---|---|---|---|
+| Киноужас | 1080p | 576p (tək) | https://raw.githubusercontent.com/itspec85/New/refs/heads/main/TV.m3u |
 
 ## Ağır, yüngül alternativi tapılmadı (zəif internetdə tutula bilər)
 
