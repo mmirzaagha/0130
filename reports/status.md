@@ -1,10 +1,10 @@
 # Playlist statusu
 
-Son yoxlama: **2026-12-05 22:14 UTC**
+Son yoxlama: **2026-12-06 11:39 UTC**
 
 - Cəmi: **107**  
 - İşləyir: **29**  
-- Gözləmədə (ilk uğursuzluq): **1**  
+- Gözləmədə (ilk uğursuzluq): **0**  
 - Bu dəfə əvəz olundu: **0**  
 - Əvəzi tapılmadı: **0**  
 - Yoxlanmadı (AZ/TR linki, yoxlayıcı ölkəsi: US): **77**
@@ -16,7 +16,3 @@ Son yoxlama: **2026-12-05 22:14 UTC**
 - Dom kino Premium HD (1080p) — 1080p
 - Hollywood — 1080p
 - BRIDGE Deluxe HD — 1080p
-
-## Gözləmədə (növbəti yoxlamada yenə işləməsə əvəz olunacaq)
-
-- NR1 — seqment HTTP 404
