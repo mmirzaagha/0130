@@ -1,10 +1,10 @@
 # Playlist statusu
 
-Son yoxlama: **2026-12-06 22:19 UTC**
+Son yoxlama: **2026-12-07 12:59 UTC**
 
 - Cəmi: **106**  
-- İşləyir: **28**  
-- Gözləmədə (ilk uğursuzluq): **1**  
+- İşləyir: **29**  
+- Gözləmədə (ilk uğursuzluq): **0**  
 - Bu dəfə əvəz olundu: **0**  
 - Əvəzi tapılmadı: **0**  
 - Yoxlanmadı (AZ/TR linki, yoxlayıcı ölkəsi: US): **77**
@@ -16,7 +16,3 @@ Son yoxlama: **2026-12-06 22:19 UTC**
 - Dom kino Premium HD (1080p) — 1080p
 - Hollywood — 1080p
 - BRIDGE Deluxe HD — 1080p
-
-## Gözləmədə (növbəti yoxlamada yenə işləməsə əvəz olunacaq)
-
-- Fanatik Max Korku — HTTP 404
