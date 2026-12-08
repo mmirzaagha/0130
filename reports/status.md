@@ -1,6 +1,6 @@
 # Playlist statusu
 
-Son yoxlama: **2026-12-07 12:59 UTC**
+Son yoxlama: **2026-12-08 04:10 UTC**
 
 - Cəmi: **106**  
 - İşləyir: **29**  
