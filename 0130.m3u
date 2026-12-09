@@ -190,7 +190,7 @@ https://live.uspeh.my/8139/video.m3u8?token=p38CeA56C8wzWCm3
 #EXTINF:-1 group-title="🎬 Film",Кинопремьера
 https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киносвидание
-https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
+https://live.uspeh.my/8041/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="🎬 Film",viju+ Megahit
 http://erlyvideo.izone.az/VIPMegahitHD/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",viju+ Premiere HD (1080p)
@@ -198,13 +198,11 @@ http://erlyvideo.izone.az/VIPPremiereHD/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",viju TV1000 Action
 http://flussonic.izone.az:80/tv1000action/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киноужас
-#EXTGRP:Кино
-https://flussonic.mkpnet.ru/tv-acc3891ba863f790/video.m3u8
+https://live.uspeh.my/8357/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="🎬 Film",КИНОКОМЕДИЯ
 http://flussonic.izone.az:80/kinokomedia/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",КИНОСЕРИЯ
-#EXTGRP:Кино
-https://flussonic.mkpnet.ru/tv-0d68bd6ff79ee87d/video.m3u8
+https://live.uspeh.my/8043/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="🎬 Film",Киносемья
 http://flussonic.izone.az:80/kinosemya/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",КиноTv
@@ -267,13 +265,14 @@ http://vipl.one/hls/28u6ktvdax/295.m3u8
 #EXTINF:-1 tvg-id="Viju nature" group-title="🧠 Sənədli",Viju nature
 http://flussonic.izone.az:80/viasatnature/index.m3u8
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",Viju explore
-https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
+#EXTGRP:Познавательные
+https://cdn.rostelekom-cdn.sbs/live/vGKKseBOhxtaSlPW.m3u8
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",Viasat History
 http://flussonic.izone.az:80/viasathistory/index.m3u8
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",Discovery Channel
 http://mfe02.cliptv.az/dash/Discovery_Channel_HDqwer456y.ism/playlist.mpd
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",National Geographic
-http://tinyurl.com/ykksxsbw
+http://91.205.196.7:8000/play/a024
 #EXTINF:-1 tvg-id="TLC" group-title="🧠 Sənədli",TLC
 http://vipl.one/hls/28u6ktvdax/169.m3u8
 #EXTINF:-1 tvg-id="TLC" group-title="🧠 Sənədli",Живая Планета
