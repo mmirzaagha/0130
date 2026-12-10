@@ -149,11 +149,11 @@
  },
  "🎬 Film|Fim Z|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎬 Film|Fanatik Max Korku|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎵 Musiqi|TURK MUZIK|1": {
   "fails": 0,
@@ -187,19 +187,9 @@
   "fails": 0,
   "last_ok": "-"
  },
- "⚽ İdman|Tabii Spor|1": {
-  "fails": 1,
-  "last_ok": "2026-12-08 21:16 UTC",
-  "why": "seqment HTTP 404"
- },
- "⚽ İdman|Tabii Spor|2": {
-  "fails": 1,
-  "last_ok": "2026-12-08 21:16 UTC",
-  "why": "seqment HTTP 404"
- },
  "⚽ İdman|Smart Spor 1|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "👶 Uşaq|MİNİKA ÇOCUK|1": {
   "fails": 0,
@@ -223,7 +213,7 @@
  },
  "👶 Uşaq|CAILLOU|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🧠 Sənədli|DMAX TR|1": {
   "fails": 0,
@@ -231,7 +221,7 @@
  },
  "🧠 Sənədli|Ed Stafford|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "⭐ Əsas|РЕН ТВ|1": {
   "fails": 0,
@@ -271,16 +261,15 @@
  },
  "🎬 Film|КИНОПОКАЗ|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎬 Film|Кинопремьера|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎬 Film|Киносвидание|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC",
-  "replaced_from": "https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎬 Film|viju+ Megahit|1": {
   "fails": 0,
@@ -296,8 +285,7 @@
  },
  "🎬 Film|Киноужас|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC",
-  "replaced_from": "https://flussonic.mkpnet.ru/tv-acc3891ba863f790/video.m3u8"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎬 Film|КИНОКОМЕДИЯ|1": {
   "fails": 0,
@@ -305,8 +293,7 @@
  },
  "🎬 Film|КИНОСЕРИЯ|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC",
-  "replaced_from": "https://flussonic.mkpnet.ru/tv-0d68bd6ff79ee87d/video.m3u8"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎬 Film|Киносемья|1": {
   "fails": 0,
@@ -318,11 +305,11 @@
  },
  "🎬 Film|.black|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎬 Film|Киносат|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎬 Film|Еврокино|1": {
   "fails": 0,
@@ -330,27 +317,27 @@
  },
  "🎬 Film|Cinema|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎬 Film|Viasat Epic Drama|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎬 Film|Dom kino Premium HD (1080p)|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎬 Film|Мосфильм. Золотая коллекция|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎬 Film|Кино 1 International [Not 24/7]|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎬 Film|Hollywood|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎬 Film|Amedia|1": {
   "fails": 0,
@@ -362,7 +349,7 @@
  },
  "🎬 Film|НАШЕ НОВОЕ КИНО|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎵 Musiqi|Muz TV|1": {
   "fails": 0,
@@ -370,11 +357,11 @@
  },
  "🎵 Musiqi|BRIDGE Deluxe HD|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🎵 Musiqi|BRIDGE Rock|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "⚽ İdman|Футбол 1|1": {
   "fails": 0,
@@ -390,15 +377,16 @@
  },
  "⚽ İdman|Viju+ Sport|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "⚽ İdman|ТВ Спорт HD|1": {
-  "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "fails": 1,
+  "last_ok": "2026-12-09 16:17 UTC",
+  "why": "HTTP 503"
  },
  "🧠 Sənədli|Animal Planet HD|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🧠 Sənədli|Viju nature|1": {
   "fails": 0,
@@ -406,8 +394,7 @@
  },
  "🧠 Sənədli|Viju explore|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:18 UTC",
-  "replaced_from": "https://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🧠 Sənədli|Viasat History|1": {
   "fails": 0,
@@ -419,12 +406,11 @@
  },
  "🧠 Sənədli|National Geographic|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:18 UTC",
-  "replaced_from": "http://tinyurl.com/ykksxsbw"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🧠 Sənədli|TLC|1": {
   "fails": 0,
-  "last_ok": "2026-12-09 16:17 UTC"
+  "last_ok": "2026-12-10 17:55 UTC"
  },
  "🧠 Sənədli|Живая Планета|1": {
   "fails": 0,
