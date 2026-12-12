@@ -176,7 +176,7 @@ http://flussonic.izone.az:80/mir/index.m3u8
 
 # 🎬 FİLM
 #EXTINF:-1 group-title="🎬 Film",Мужское кино
-http://flussonic.izone.az:80/mkino/index.m3u8
+http://176.113.48.221:8986/136
 #EXTINF:-1 group-title="🎬 Film",Киноxит
 http://flussonic.izone.az:80/kinoxit/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Kinomiks
