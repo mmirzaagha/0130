@@ -186,15 +186,15 @@ http://flussonic.izone.az:80/mir/index.m3u8
 
 # 🎬 FİLM
 #EXTINF:-1 group-title="🎬 Film",Мужское кино
-http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
+https://live.uspeh.my/8070/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="🎬 Film",Киноxит
-http://flussonic.izone.az:80/kinoxit/index.m3u8
+https://live.uspeh.my/8039/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="🎬 Film",Kinomiks
-http://flussonic.izone.az:80/kinomiks/index.m3u8
+https://live.uspeh.my/8040/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="🎬 Film",КИНОПОКАЗ
-https://live.uspeh.my/8139/video.m3u8?token=p38CeA56C8wzWCm3
+https://live.uspeh.my/8139/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="🎬 Film",Кинопремьера
-https://stream8.cinerama.uz/1207/tracks-v1a1/mono.m3u8
+https://live.uspeh.my/8199/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="🎬 Film",Киносвидание
 https://live.uspeh.my/8041/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
 #EXTINF:-1 group-title="🎬 Film",viju+ Megahit
@@ -211,9 +211,9 @@ http://flussonic.izone.az:80/kinokomedia/index.m3u8
 #EXTGRP:Кино
 https://flussonic.mkpnet.ru/tv-0d68bd6ff79ee87d/video.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киносемья
-http://flussonic.izone.az:80/kinosemya/index.m3u8
+https://live.uspeh.my/8047/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="🎬 Film",КиноTv
-http://vod.tuva.ru/kinotv/index.m3u8
+https://live.uspeh.my/8207/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="🎬 Film",Киносат
 http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Еврокино
@@ -272,6 +272,13 @@ https://live.antenna-tv.com/shpionskoe/index.m3u8
 https://live.antenna-tv.com/tureckoe/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",ANTENNA По реальным событиям
 https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
+
+#EXTINF:-1 group-title="🎬 Film",КАДР Боевик
+https://live.antenna-tv.com/kadr-boevik/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",КАДР Хиты
+https://live.antenna-tv.com/kadr-hity/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",КАДР Новинки
+https://live.antenna-tv.com/kadr-novinki/index.m3u8
 
 
 
