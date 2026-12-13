@@ -1,20 +1,14 @@
 # Playlist statusu
 
-Son yoxlama: **2026-12-13 17:19 UTC**
+Son yoxlama: **2026-12-13 18:44 UTC**
 
-- Cəmi: **104**  
-- İşləyir: **28**  
-- Gözləmədə (ilk uğursuzluq): **0**  
+- Cəmi: **106**  
+- İşləyir: **27**  
+- Gözləmədə (ilk uğursuzluq): **2**  
 - Bu dəfə əvəz olundu: **0**  
 - Əvəzi tapılmadı: **0**  
-- Yoxlanmadı (AZ/TR linki, yoxlayıcı ölkəsi: US): **76**
+- Yoxlanmadı (AZ/TR linki, yoxlayıcı ölkəsi: US): **77**
 
-
-## Yüngül variantla əvəz olunanlar (keyfiyyət)
-
-| Kanal | Əvvəl | İndi | Mənbə |
-|---|---|---|---|
-| КИНОСЕРИЯ | 1080p | 576p (tək) | https://raw.githubusercontent.com/itspec85/New/refs/heads/main/TV.m3u |
 
 ## Ağır, yüngül alternativi tapılmadı (zəif internetdə tutula bilər)
 
@@ -23,3 +17,8 @@ Son yoxlama: **2026-12-13 17:19 UTC**
 - Dom kino Premium HD (1080p) — 1080p
 - Hollywood — 1080p
 - BRIDGE Deluxe HD — 1080p
+
+## Gözləmədə (növbəti yoxlamada yenə işləməsə əvəz olunacaq)
+
+- CBC Sport HD [Geo-blocked] — HTTP 403
+- Fanatik Max Korku — HTTP 404
