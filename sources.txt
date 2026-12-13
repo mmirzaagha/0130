@@ -4,11 +4,12 @@
 # Link əlavə etsən: daha çox əvəz tapılır, amma ilk yoxlama uzanır (siyahı böyükdürsə).
 # Link silsən: əvəz imkanı azalır; ölü kanallar silinir (config.json-da remove_unfixed true-dursa).
 # GitHub "blob" linki də olar, avtomatik raw-a çevrilir.
-https://raw.githubusercontent.com/eyvaz1988/eyvaziptv/refs/heads/main/Aztelecom.m3u8
+https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avtomini.m3u
+https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avto.m3u
+https://raw.githubusercontent.com/slava-67/TV/IPTV/avto-full.m3u
 https://raw.githubusercontent.com/slava-67/TV/IPTV/iptv.m3u
 https://raw.githubusercontent.com/eyvaz1988/eyvaziptv/refs/heads/main/iptv.m3u
 https://iptv.org.ua/iptv/avto-full.m3u
-https://raw.githubusercontent.com/slava-67/TV/IPTV/avto-full.m3u
 https://raw.githubusercontent.com/itspec85/New/refs/heads/main/TV.m3u
 https://raw.githubusercontent.com/Jasser293/mama/refs/heads/main/Listtv
 https://raw.githubusercontent.com/Jasser293/MyList/refs/heads/main/list
@@ -16,3 +17,4 @@ https://raw.githubusercontent.com/la22lo/sports/refs/heads/main/futbol.m3u
 https://raw.githubusercontent.com/aydin-rustemov/iptv/refs/heads/main/playlist.m3u
 https://raw.githubusercontent.com/ASKER80PMR/IPTV/refs/heads/main/MoeTV.m3u8
 https://raw.githubusercontent.com/ASKER80PMR/IPTV/refs/heads/main/UrsuTV.m3u8
+https://raw.githubusercontent.com/eyvaz1988/eyvaziptv/refs/heads/main/Aztelecom.m3u8
