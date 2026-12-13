@@ -39,6 +39,8 @@ http://cdn-konultvazerbaijan.yayin.com.tr/konultvazerbaijan/konultvazerbaijan/pl
 https://a8.radyotelekom.com.tr:3276/stream/play.m3u8
 #EXTINF:-1 group-title="🎬 Film",ATV Cinema AZ
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/S8VNGCFUZYYPDT/2120/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",FTV
+https://stream.ftv.az/live/ftv.m3u8
 
 # 🎵 MUSİQİ
 #EXTINF:-1 group-title="🎵 Musiqi", MuzTv Azerbaycan
@@ -53,6 +55,8 @@ https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 
 
 # ⚽ İDMAN
+#EXTINF:-1 group-title="⚽ İdman",CBC Sport HD [Geo-blocked]
+https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
 #EXTINF:-1 group-title="⚽ İdman",CBC Sport
 http://erlyvideo.izone.az:80/cbcsporthd/index.m3u8
 #EXTINF:-1 group-title="⚽ İdman",İdman Azərbaycan
