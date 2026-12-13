@@ -214,8 +214,6 @@ https://flussonic.mkpnet.ru/tv-0d68bd6ff79ee87d/video.m3u8
 http://flussonic.izone.az:80/kinosemya/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",КиноTv
 http://vod.tuva.ru/kinotv/index.m3u8
-#EXTINF:-1 group-title="🎬 Film",.black
-http://85.117.61.84/black/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киносат
 http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Еврокино
@@ -242,6 +240,38 @@ http://185.46.16.239:8000/Nickelodeon
 http://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",ACTION TVOE KINO HD
 http://194.213.121.1:4321/udp/228.0.3.174:1234
+#EXTINF:-1 group-title="🎬 Film",.black
+http://85.117.61.84/black/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",.red
+http://85.117.37.43/red/index.m3u8
+
+
+#EXTINF:-1 group-title="🎬 Film",ANTENNA Детективы
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",ANTENNA Ужасы
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",ANTENNA Для всей семьи
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",ANTENNA Фильмы-катастрофы
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",ANTENNA Криминал
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",ANTENNA Комедии
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",ANTENNA Комедийные боевики
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",ANTENNA Мафия и гангстеры
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",ANTENNA Монстры и зомби
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",ANTENNA Новинки
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",ANTENNA Шпионское кино
+https://live.antenna-tv.com/shpionskoe/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",ANTENNA Турецкое кино
+https://live.antenna-tv.com/tureckoe/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",ANTENNA По реальным событиям
+https://live.antenna-tv.com/realnye-sobytiya/index.m3u8
 
 
 
