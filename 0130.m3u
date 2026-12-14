@@ -55,8 +55,6 @@ https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 
 
 # ⚽ İDMAN
-#EXTINF:-1 group-title="⚽ İdman",CBC Sport HD [Geo-blocked]
-https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
 #EXTINF:-1 group-title="⚽ İdman",CBC Sport
 http://erlyvideo.izone.az:80/cbcsporthd/index.m3u8
 #EXTINF:-1 group-title="⚽ İdman",İdman Azərbaycan
@@ -186,11 +184,11 @@ http://flussonic.izone.az:80/mir/index.m3u8
 
 # 🎬 FİLM
 #EXTINF:-1 group-title="🎬 Film",Мужское кино
-https://live.uspeh.my/8070/video.m3u8?token=WhobqY9BarAQSVrK
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киноxит
 https://live.uspeh.my/8039/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="🎬 Film",Kinomiks
-https://live.uspeh.my/8040/video.m3u8?token=WhobqY9BarAQSVrK
+http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",КИНОПОКАЗ
 https://live.uspeh.my/8139/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="🎬 Film",Кинопремьера
@@ -213,7 +211,7 @@ https://flussonic.mkpnet.ru/tv-0d68bd6ff79ee87d/video.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киносемья
 https://live.uspeh.my/8047/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="🎬 Film",КиноTv
-https://live.uspeh.my/8207/video.m3u8?token=WhobqY9BarAQSVrK
+http://vod.tuva.ru/kinotv/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киносат
 http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Еврокино
