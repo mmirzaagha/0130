@@ -175,7 +175,7 @@ http://flussonic.izone.az:80/tv3/mono.m3u8
 #EXTINF:-1 tvg-id="ntv" group-title="⭐ Əsas",СТС
 http://flussonic.izone.az:80/ctc/index.m3u8
 #EXTINF:-1 tvg-id="ntv" group-title="⭐ Əsas",ТНТ
-http://185.46.16.239:8000/TNT
+https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0-1k_v5.m3u8
 #EXTINF:-1 tvg-id="ntv" group-title="⭐ Əsas",Пятница!
 http://31.131.141.195:8000/play/2060/index.m3u8
 #EXTINF:-1 tvg-id="ntv" group-title="⭐ Əsas",Мир ТВ
@@ -233,7 +233,7 @@ http://flussonic.izone.az:80/amedia1/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Amedia 2
 http://flussonic.izone.az:80/amedia2/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",НАШЕ НОВОЕ КИНО
-http://185.46.16.239:8000/Nickelodeon
+http://91.205.196.7:8000/play/a03k
 #EXTINF:-1 group-title="🎬 Film",НСТ SD
 http://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",ACTION TVOE KINO HD

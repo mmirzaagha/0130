@@ -1,39 +1,33 @@
 # Playlist statusu
 
-Son yoxlama: **2026-12-14 18:56 UTC**
+Son yoxlama: **2026-12-15 22:54 UTC**
 
-- Cəmi: **130**  
-- İşləyir: **50**  
-- Gözləmədə (ilk uğursuzluq): **8**  
-- Bu dəfə əvəz olundu: **0**  
+- Cəmi: **129**  
+- İşləyir: **54**  
+- Gözləmədə (ilk uğursuzluq): **2**  
+- Bu dəfə əvəz olundu: **2**  
 - Əvəzi tapılmadı: **0**  
 - Yoxlanmadı (AZ/TR linki, yoxlayıcı ölkəsi: US): **71**
 
 
-## Yüngül variantla əvəz olunanlar (keyfiyyət)
+## Əvəz olunanlar
 
-| Kanal | Əvvəl | İndi | Mənbə |
-|---|---|---|---|
-| Мужское кино | 1080p | 576p (tək) | https://raw.githubusercontent.com/slava-67/TV/IPTV/avto-full.m3u |
-| Kinomiks | 1080p | 576p (tək) | https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avtomini.m3u |
-| КиноTv | 1080p | 576p (tək) | https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avtomini.m3u |
+| Kanal | Yeni link | Mənbə |
+|---|---|---|
+| ТНТ | `https://streaming.thestream.cyou/live/38-req_offset_28000000-req_windo` | https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avtomini.m3u |
+| НАШЕ НОВОЕ КИНО | `http://91.205.196.7:8000/play/a03k` | https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avto.m3u |
 
 ## Ağır, yüngül alternativi tapılmadı (zəif internetdə tutula bilər)
 
+- Киноxит — 1080p
 - Кинопремьера — 1080p
 - Киноужас — 1080p
-- Dom kino Premium HD (1080p) — 1080p
+- Киносемья — 1080p
 - Hollywood — 1080p
 - BRIDGE Deluxe HD — 1080p
 - Eurosport 1 HD — 1080p
 
 ## Gözləmədə (növbəti yoxlamada yenə işləməsə əvəz olunacaq)
 
-- ТНТ — ConnectTimeout
-- Киноxит — HTTP 403
-- КИНОПОКАЗ — HTTP 403
-- Киносемья — HTTP 403
-- НАШЕ НОВОЕ КИНО — ConnectTimeout
-- ANTENNA Детективы — seqment: ReadTimeout
-- ANTENNA Новинки — seqment HTTP 502
-- КАДР Новинки — seqment: ReadTimeout
+- Dom kino Premium HD (1080p) — HTTP 403
+- Мосфильм. Золотая коллекция — HTTP 403
