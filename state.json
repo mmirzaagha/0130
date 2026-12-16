@@ -153,11 +153,11 @@
  },
  "🎬 Film|Fim Z|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|Fanatik Max Korku|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎵 Musiqi|TURK MUZIK|1": {
   "fails": 0,
@@ -181,15 +181,15 @@
  },
  "🎵 Musiqi|NUMBER ONE TÜRK ASK|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎵 Musiqi|NUMBER ONE TÜRK DAMAR|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎵 Musiqi|NUMBER ONE TÜRK DANCE|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "⚽ İdman|HT SPOR|1": {
   "fails": 0,
@@ -205,7 +205,7 @@
  },
  "⚽ İdman|Smart Spor 1|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "👶 Uşaq|MİNİKA ÇOCUK|1": {
   "fails": 0,
@@ -229,7 +229,7 @@
  },
  "👶 Uşaq|CAILLOU|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🧠 Sənədli|DMAX TR|1": {
   "fails": 0,
@@ -237,7 +237,7 @@
  },
  "🧠 Sənədli|Ed Stafford|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "⭐ Əsas|РЕН ТВ|1": {
   "fails": 0,
@@ -253,12 +253,11 @@
  },
  "⭐ Əsas|ТНТ|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC",
-  "replaced_from": "http://185.46.16.239:8000/TNT"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "⭐ Əsas|Пятница!|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "⭐ Əsas|Мир ТВ|1": {
   "fails": 0,
@@ -266,27 +265,31 @@
  },
  "🎬 Film|Мужское кино|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|Киноxит|1": {
-  "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "fails": 1,
+  "last_ok": "2026-12-15 22:52 UTC",
+  "why": "HTTP 500"
  },
  "🎬 Film|Kinomiks|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|КИНОПОКАЗ|1": {
-  "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "fails": 1,
+  "last_ok": "2026-12-15 22:52 UTC",
+  "why": "HTTP 500"
  },
  "🎬 Film|Кинопремьера|1": {
-  "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "fails": 1,
+  "last_ok": "2026-12-15 22:52 UTC",
+  "why": "HTTP 500"
  },
  "🎬 Film|Киносвидание|1": {
-  "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "fails": 1,
+  "last_ok": "2026-12-15 22:52 UTC",
+  "why": "HTTP 500"
  },
  "🎬 Film|viju+ Megahit|1": {
   "fails": 0,
@@ -301,28 +304,31 @@
   "last_ok": "2026-11-29 11:43 UTC"
  },
  "🎬 Film|Киноужас|1": {
-  "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "fails": 1,
+  "last_ok": "2026-12-15 22:52 UTC",
+  "why": "HTTP 500"
  },
  "🎬 Film|КИНОКОМЕДИЯ|1": {
   "fails": 0,
   "last_ok": "2026-11-29 11:43 UTC"
  },
  "🎬 Film|КИНОСЕРИЯ|1": {
-  "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "fails": 1,
+  "last_ok": "2026-12-15 22:52 UTC",
+  "why": "ConnectTimeout"
  },
  "🎬 Film|Киносемья|1": {
-  "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "fails": 1,
+  "last_ok": "2026-12-15 22:52 UTC",
+  "why": "HTTP 500"
  },
  "🎬 Film|КиноTv|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|Киносат|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|Еврокино|1": {
   "fails": 0,
@@ -330,29 +336,19 @@
  },
  "🎬 Film|Cinema|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|Viasat Epic Drama|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
- },
- "🎬 Film|Dom kino Premium HD (1080p)|1": {
-  "fails": 1,
-  "last_ok": "2026-12-14 18:54 UTC",
-  "why": "HTTP 403"
- },
- "🎬 Film|Мосфильм. Золотая коллекция|1": {
-  "fails": 1,
-  "last_ok": "2026-12-14 18:54 UTC",
-  "why": "HTTP 403"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|Кино 1 International [Not 24/7]|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|Hollywood|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|Amedia|1": {
   "fails": 0,
@@ -364,88 +360,87 @@
  },
  "🎬 Film|НАШЕ НОВОЕ КИНО|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC",
-  "replaced_from": "http://185.46.16.239:8000/Nickelodeon"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|НСТ SD|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|ACTION TVOE KINO HD|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|.black|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|.red|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|ANTENNA Детективы|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|ANTENNA Ужасы|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|ANTENNA Для всей семьи|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|ANTENNA Фильмы-катастрофы|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|ANTENNA Криминал|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|ANTENNA Комедии|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|ANTENNA Комедийные боевики|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|ANTENNA Мафия и гангстеры|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|ANTENNA Монстры и зомби|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|ANTENNA Новинки|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|ANTENNA Шпионское кино|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|ANTENNA Турецкое кино|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|ANTENNA По реальным событиям|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|КАДР Боевик|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|КАДР Хиты|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎬 Film|КАДР Новинки|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎵 Musiqi|Muz TV|1": {
   "fails": 0,
@@ -453,11 +448,11 @@
  },
  "🎵 Musiqi|BRIDGE Deluxe HD|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🎵 Musiqi|BRIDGE Rock|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "⚽ İdman|Футбол 1|1": {
   "fails": 0,
@@ -473,23 +468,23 @@
  },
  "⚽ İdman|Viju+ Sport|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "⚽ İdman|ТВ Спорт HD|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "⚽ İdman|Матч TV|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "⚽ İdman|Eurosport 1 HD|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🧠 Sənədli|Animal Planet HD|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🧠 Sənədli|Viju nature|1": {
   "fails": 0,
@@ -497,7 +492,7 @@
  },
  "🧠 Sənədli|Viju explore|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🧠 Sənədli|Viasat History|1": {
   "fails": 0,
@@ -509,11 +504,11 @@
  },
  "🧠 Sənədli|National Geographic|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🧠 Sənədli|TLC|1": {
   "fails": 0,
-  "last_ok": "2026-12-15 22:52 UTC"
+  "last_ok": "2026-12-16 14:08 UTC"
  },
  "🧠 Sənədli|Живая Планета|1": {
   "fails": 0,

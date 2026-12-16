@@ -39,3 +39,5 @@
 2026-12-14 18:56 UTC | ⚽ İdman | CBC Sport HD [Geo-blocked] | SİLİNDİ (HTTP 403, 1 namizəd işləmir) | https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8
 2026-12-15 22:54 UTC | ⭐ Əsas | ТНТ | http://185.46.16.239:8000/TNT -> https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0-1k_v5.m3u8 (https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avtomini.m3u, 1.00)
 2026-12-15 22:54 UTC | 🎬 Film | НАШЕ НОВОЕ КИНО | http://185.46.16.239:8000/Nickelodeon -> http://91.205.196.7:8000/play/a03k (https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avto.m3u, 1.00)
+2026-12-16 14:09 UTC | 🎬 Film | Dom kino Premium HD (1080p) | SİLİNDİ (HTTP 403, 7 namizəd işləmir) | http://185.76.10.53:8080/srv5/dom_kino_premium/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
+2026-12-16 14:09 UTC | 🎬 Film | Мосфильм. Золотая коллекция | SİLİNDİ (HTTP 403, 5 namizəd işləmir) | http://185.76.10.53:8080/srv5/mosfilm/tracks-v1a1/mono.m3u8?cid=144&did=5366158&m=1&rid=24397&token=2022b6576a65c40ede42a7d4941b5471
