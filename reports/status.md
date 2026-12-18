@@ -1,31 +1,25 @@
 # Playlist statusu
 
-Son yoxlama: **2026-12-18 09:23 UTC**
+Son yoxlama: **2026-12-18 19:38 UTC**
 
-- Cəmi: **127**  
-- İşləyir: **49**  
-- Gözləmədə (ilk uğursuzluq): **3**  
-- Bu dəfə əvəz olundu: **3**  
+- Cəmi: **126**  
+- İşləyir: **55**  
+- Gözləmədə (ilk uğursuzluq): **0**  
+- Bu dəfə əvəz olundu: **0**  
 - Əvəzi tapılmadı: **0**  
 - Yoxlanmadı (AZ/TR linki, yoxlayıcı ölkəsi: US): **71**
 
 
-## Əvəz olunanlar
+## Yüngül variantla əvəz olunanlar (keyfiyyət)
 
-| Kanal | Yeni link | Mənbə |
-|---|---|---|
-| КИНОПОКАЗ | `https://live.uspeh.my/8139/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott` | https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avto.m3u |
-| Киносвидание | `https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8` | https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avto.m3u |
-| Киноужас | `https://live.uspeh.my/8357/video.m3u8?token=WhobqY9BarAQSVrK` | https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avto.m3u |
+| Kanal | Əvvəl | İndi | Mənbə |
+|---|---|---|---|
+| Киноужас | 1080p | 576p (tək) | https://raw.githubusercontent.com/itspec85/New/refs/heads/main/TV.m3u |
 
 ## Ağır, yüngül alternativi tapılmadı (zəif internetdə tutula bilər)
 
+- Кинопремьера — 1080p
+- Киносемья — 1080p
 - Hollywood — 1080p
 - BRIDGE Deluxe HD — 1080p
 - Eurosport 1 HD — 1080p
-
-## Gözləmədə (növbəti yoxlamada yenə işləməsə əvəz olunacaq)
-
-- Кинопремьера — HTTP 403
-- Киносемья — HTTP 403
-- ТВ Спорт HD — HTTP 503
