@@ -185,16 +185,14 @@ http://flussonic.izone.az:80/mir/index.m3u8
 # 🎬 FİLM
 #EXTINF:-1 group-title="🎬 Film",Мужское кино
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
-#EXTINF:-1 group-title="🎬 Film",Киноxит
-https://live.uspeh.my/8039/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="🎬 Film",Kinomiks
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",КИНОПОКАЗ
-https://live.uspeh.my/8139/video.m3u8?token=WhobqY9BarAQSVrK
+https://live.uspeh.my/8139/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
 #EXTINF:-1 group-title="🎬 Film",Кинопремьера
 https://live.uspeh.my/8199/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="🎬 Film",Киносвидание
-https://live.uspeh.my/8041/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
 #EXTINF:-1 group-title="🎬 Film",viju+ Megahit
 http://erlyvideo.izone.az/VIPMegahitHD/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",viju+ Premiere HD (1080p)
@@ -202,7 +200,7 @@ http://erlyvideo.izone.az/VIPPremiereHD/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",viju TV1000 Action
 http://flussonic.izone.az:80/tv1000action/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киноужас
-https://live.uspeh.my/8357/video.m3u8?token=vx6V5iQj3YA9PNot&type=ott
+https://live.uspeh.my/8357/video.m3u8?token=WhobqY9BarAQSVrK
 #EXTINF:-1 group-title="🎬 Film",КИНОКОМЕДИЯ
 http://flussonic.izone.az:80/kinokomedia/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",КИНОСЕРИЯ
