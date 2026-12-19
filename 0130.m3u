@@ -228,7 +228,7 @@ http://flussonic.izone.az:80/amedia1/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Amedia 2
 http://flussonic.izone.az:80/amedia2/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",НАШЕ НОВОЕ КИНО
-http://91.205.196.7:8000/play/a03k
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",НСТ SD
 http://vod.tuva.ru/nst/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",ACTION TVOE KINO HD
@@ -295,7 +295,7 @@ http://109.205.166.68/2712/match_futbol_2/index3.m3u8?st=jZDkhPwrilakQINreN0w2w&
 #EXTINF:-1 group-title="⚽ İdman",Футбол 3
 http://109.205.166.68/2712/match_futbol_3/index3.m3u8?st=jZDkhPwrilakQINreN0w2w&e=1652674806
 #EXTINF:-1 group-title="⚽ İdman",Viju+ Sport
-http://91.205.196.7:8000/play/a02y
+https://live.uspeh.my/8015/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 group-title="⚽ İdman",ТВ Спорт HD
 http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="⚽ İdman",Матч TV
@@ -317,7 +317,7 @@ http://flussonic.izone.az:80/viasathistory/index.m3u8
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",Discovery Channel
 http://mfe02.cliptv.az/dash/Discovery_Channel_HDqwer456y.ism/playlist.mpd
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",National Geographic
-http://91.205.196.7:8000/play/a024
+https://fr-01.smotret-televizor.sbs/live/v3znGluDKYie_PTb.m3u8
 #EXTINF:-1 tvg-id="TLC" group-title="🧠 Sənədli",TLC
 http://vipl.one/hls/28u6ktvdax/169.m3u8
 #EXTINF:-1 tvg-id="TLC" group-title="🧠 Sənədli",Живая Планета
