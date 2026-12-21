@@ -317,7 +317,7 @@ http://flussonic.izone.az:80/viasathistory/index.m3u8
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",Discovery Channel
 http://mfe02.cliptv.az/dash/Discovery_Channel_HDqwer456y.ism/playlist.mpd
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",National Geographic
-https://fr-01.smotret-televizor.sbs/live/v3znGluDKYie_PTb.m3u8
+https://live.uspeh.my/8080/video.m3u8?token=JNbLLwxquHVfzGHP
 #EXTINF:-1 tvg-id="TLC" group-title="🧠 Sənədli",TLC
 http://vipl.one/hls/28u6ktvdax/169.m3u8
 #EXTINF:-1 tvg-id="TLC" group-title="🧠 Sənədli",Живая Планета
