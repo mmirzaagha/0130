@@ -208,7 +208,7 @@ http://flussonic.izone.az:80/kinokomedia/index.m3u8
 #EXTGRP:Кино
 https://flussonic.mkpnet.ru/tv-0d68bd6ff79ee87d/video.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киносемья
-https://live.uspeh.my/8047/video.m3u8?token=CnzFfhGywnYLtwQr
+https://str2.tvcom.uz/63/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="🎬 Film",КиноTv
 http://vod.tuva.ru/kinotv/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Киносат
