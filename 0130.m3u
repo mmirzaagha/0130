@@ -222,7 +222,7 @@ http://195.189.60.253/118/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Кино 1 International [Not 24/7]
 http://kino-1.catcast.tv/content/38617/index.m3u8
 #EXTINF:-1 tvg-id="Discovery" group-title="🎬 Film",Hollywood
-https://stream8.cinerama.uz/1443/tracks-v1a1/mono.m3u8
+https://str2.tvcom.uz/133/index.m3u8?token=a47f68a410519c236aa2d97aa2563f07
 #EXTINF:-1 group-title="🎬 Film",Amedia 
 http://flussonic.izone.az:80/amedia1/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Amedia 2
