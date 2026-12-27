@@ -132,6 +132,12 @@ https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198
 https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8
 
 # ⚽ İDMAN
+#EXTINF:-1 group-title="⚽ İdman", BEIN SPORTS 1 HD (TURKEY)
+http://xbyte.lxi.be/vavo.php?ID=593493860
+#EXTINF:-1 group-title="⚽ İdman", BEIN SPORTS 1 HD
+http://xbyte.lxi.be/vavo.php?ID=662179620
+#EXTINF:-1 group-title="⚽ İdman", BEIN SPORTS 1 H265
+http://xbyte.lxi.be/vavo.php?ID=2403425031
 #EXTINF:-1 group-title="⚽ İdman", HT SPOR
 https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/ht-spor/ht-spor.m3u8
 #EXTINF:-1 group-title="⚽ İdman", A SPOR
