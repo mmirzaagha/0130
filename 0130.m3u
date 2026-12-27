@@ -233,8 +233,6 @@ http://flussonic.izone.az:80/amedia2/index.m3u8
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",НСТ SD
 http://vod.tuva.ru/nst/index.m3u8
-#EXTINF:-1 group-title="🎬 Film",ACTION TVOE KINO HD
-http://194.213.121.1:4321/udp/228.0.3.174:1234
 #EXTINF:-1 group-title="🎬 Film",.black
 http://85.117.61.84/black/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",.red
