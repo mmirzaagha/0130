@@ -4,6 +4,7 @@
 # Link əlavə etsən: daha çox əvəz tapılır, amma ilk yoxlama uzanır (siyahı böyükdürsə).
 # Link silsən: əvəz imkanı azalır; ölü kanallar silinir (config.json-da remove_unfixed true-dursa).
 # GitHub "blob" linki də olar, avtomatik raw-a çevrilir.
+https://raw.githubusercontent.com/Realist33/iptv/refs/heads/main/Kanallar.m3u
 https://gist.githubusercontent.com/Realist33/7a2bfb5452cd155bf1b9c8132708c0eb/raw/6054ef9bd6f93d7db303c186053f2b4041be5dbc/VavoTvKategoriliLogolu.m3u
 https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avtomini.m3u
 https://raw.githubusercontent.com/slava-67/TV/refs/heads/IPTV/avto.m3u
