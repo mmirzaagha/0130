@@ -1,20 +1,20 @@
 # Playlist statusu
 
-Son yoxlama: **2026-12-27 16:58 UTC**
+Son yoxlama: **2026-12-27 17:48 UTC**
 
 - Cəmi: **126**  
-- İşləyir: **54**  
+- İşləyir: **53**  
 - Gözləmədə (ilk uğursuzluq): **1**  
-- Bu dəfə əvəz olundu: **0**  
+- Bu dəfə əvəz olundu: **1**  
 - Əvəzi tapılmadı: **0**  
-- Yoxlanmadı (AZ/TR linki, yoxlayıcı ölkəsi: US): **71**
+- Yoxlanmadı (AZ/TR linki, yoxlayıcı ölkəsi: CA): **71**
 
 
-## Yüngül variantla əvəz olunanlar (keyfiyyət)
+## Əvəz olunanlar
 
-| Kanal | Əvvəl | İndi | Mənbə |
-|---|---|---|---|
-| National Geographic | 1080p | 576p (tək) | https://raw.githubusercontent.com/slava-67/TV/IPTV/iptv.m3u |
+| Kanal | Yeni link | Mənbə |
+|---|---|---|
+| ТВ Спорт HD | `https://rpn3.bozztv.com/dvrfl07/ushba46/tracks-v1a1/mono.m3u8` | https://raw.githubusercontent.com/slava-67/TV/IPTV/iptv.m3u |
 
 ## Ağır, yüngül alternativi tapılmadı (zəif internetdə tutula bilər)
 
@@ -24,4 +24,4 @@ Son yoxlama: **2026-12-27 16:58 UTC**
 
 ## Gözləmədə (növbəti yoxlamada yenə işləməsə əvəz olunacaq)
 
-- ТВ Спорт HD — HTTP 503
+- National Geographic — HTTP 403
