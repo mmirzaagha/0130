@@ -1,20 +1,14 @@
 # Playlist statusu
 
-Son yoxlama: **2026-12-27 17:48 UTC**
+Son yoxlama: **2026-12-27 18:21 UTC**
 
-- Cəmi: **126**  
-- İşləyir: **53**  
-- Gözləmədə (ilk uğursuzluq): **1**  
-- Bu dəfə əvəz olundu: **1**  
+- Cəmi: **127**  
+- İşləyir: **51**  
+- Gözləmədə (ilk uğursuzluq): **5**  
+- Bu dəfə əvəz olundu: **0**  
 - Əvəzi tapılmadı: **0**  
-- Yoxlanmadı (AZ/TR linki, yoxlayıcı ölkəsi: CA): **71**
+- Yoxlanmadı (AZ/TR linki, yoxlayıcı ölkəsi: US): **71**
 
-
-## Əvəz olunanlar
-
-| Kanal | Yeni link | Mənbə |
-|---|---|---|
-| ТВ Спорт HD | `https://rpn3.bozztv.com/dvrfl07/ushba46/tracks-v1a1/mono.m3u8` | https://raw.githubusercontent.com/slava-67/TV/IPTV/iptv.m3u |
 
 ## Ağır, yüngül alternativi tapılmadı (zəif internetdə tutula bilər)
 
@@ -24,4 +18,8 @@ Son yoxlama: **2026-12-27 17:48 UTC**
 
 ## Gözləmədə (növbəti yoxlamada yenə işləməsə əvəz olunacaq)
 
-- National Geographic — HTTP 403
+- КИНОПОКАЗ — ConnectionError
+- Кинопремьера — ConnectTimeout
+- Hollywood — ConnectionError
+- ANTENNA Ужасы — seqment: ReadTimeout
+- Viju+ Sport — ConnectTimeout
