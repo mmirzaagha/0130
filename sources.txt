@@ -19,3 +19,4 @@ https://raw.githubusercontent.com/ASKER80PMR/IPTV/refs/heads/main/MoeTV.m3u8
 https://raw.githubusercontent.com/ASKER80PMR/IPTV/refs/heads/main/UrsuTV.m3u8
 https://raw.githubusercontent.com/eyvaz1988/eyvaziptv/refs/heads/main/Aztelecom.m3u8
 https://raw.githubusercontent.com/qazim/IPTV/refs/heads/main/all_channels.m3u
+https://raw.githubusercontent.com/egno/egno.github.io/refs/heads/master/kino.m3u
