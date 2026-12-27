@@ -188,9 +188,9 @@ http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",Kinomiks
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",КИНОПОКАЗ
-https://live.uspeh.my/8139/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+http://tv.ttk.mx:9150
 #EXTINF:-1 group-title="🎬 Film",Кинопремьера
-https://live.uspeh.my/8199/video.m3u8?token=JNbLLwxquHVfzGHP&type=ott
+http://tv.ttk.mx:9162
 #EXTINF:-1 group-title="🎬 Film",Киносвидание
 https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
 #EXTINF:-1 group-title="🎬 Film",viju+ Megahit
@@ -295,7 +295,7 @@ http://109.205.166.68/2712/match_futbol_2/index3.m3u8?st=jZDkhPwrilakQINreN0w2w&
 #EXTINF:-1 group-title="⚽ İdman",Футбол 3
 http://109.205.166.68/2712/match_futbol_3/index3.m3u8?st=jZDkhPwrilakQINreN0w2w&e=1652674806
 #EXTINF:-1 group-title="⚽ İdman",Viju+ Sport
-https://live.uspeh.my/8015/video.m3u8?token=JNbLLwxquHVfzGHP
+http://tv.ttk.mx:9187
 #EXTINF:-1 group-title="⚽ İdman",ТВ Спорт HD
 http://live-3.otcnet.ru/sportivny/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="⚽ İdman",Матч TV
@@ -317,7 +317,7 @@ http://flussonic.izone.az:80/viasathistory/index.m3u8
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",Discovery Channel
 http://mfe02.cliptv.az/dash/Discovery_Channel_HDqwer456y.ism/playlist.mpd
 #EXTINF:-1 tvg-id="Viju explore" group-title="🧠 Sənədli",National Geographic
-https://live.uspeh.my/8080/video.m3u8?token=JNbLLwxquHVfzGHP
+https://stream8.cinerama.uz/1041/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-id="TLC" group-title="🧠 Sənədli",TLC
 http://vipl.one/hls/28u6ktvdax/169.m3u8
 #EXTINF:-1 tvg-id="TLC" group-title="🧠 Sənədli",Живая Планета
