@@ -113,6 +113,12 @@ https://live.duhnet.tv/S2/HLS_LIVE/eurodnp/track_4_1000/playlist.m3u8
 
 
 # 🎬 FİLM
+#EXTINF:-1 group-title="🎬 Film",SiNEMA TV HD
+http://xbyte.lxi.be/vavo.php?ID=2780830033
+#EXTINF:-1 group-title="🎬 Film",SiNEMA 1002 HD
+http://xbyte.lxi.be/vavo.php?ID=1076643856
+#EXTINF:-1 group-title="🎬 Film",SiNEMA AiLE HD
+http://xbyte.lxi.be/vavo.php?ID=3000594763
 #EXTINF:-1 tvg-logo="https://e7.pngegg.com/pngimages/879/420/png-clipart-film-video-production-television-graphy-cine-miscellaneous-label-thumbnail.png" group-title="🎬 Film",SiNEMA 1
 https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="🎬 Film",Fim Z
