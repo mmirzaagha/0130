@@ -41,6 +41,10 @@ https://a8.radyotelekom.com.tr:3276/stream/play.m3u8
 http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/S8VNGCFUZYYPDT/2120/index.m3u8
 #EXTINF:-1 group-title="🎬 Film",FTV
 https://stream.ftv.az/live/ftv.m3u8
+#EXTINF:-1 group-title="🎬 Film",AzBrain Tv
+http://80.69.59.104:8090/index.m3u8
+#EXTINF:-1 group-title="🎬 Film",KinoXit Azerbaijan
+https://a8.radyotelekom.com.tr:3668/stream/play.m3u8
 
 # 🎵 MUSİQİ
 #EXTINF:-1 group-title="🎵 Musiqi", MuzTv Azerbaycan
@@ -49,6 +53,10 @@ http://flussonic.izone.az:80/muztvaz/index.m3u8
 http://flussonic.izone.az:80/tmb/index.m3u8
 #EXTINF:-1 group-title="🎵 Musiqi",KN Music TV
 https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🎵 Musiqi",MAX TV
+https://cdn4.yayin.com.tr/maxtv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="🎵 Musiqi",MUSİC AZERBAİJAN POP
+https://cdn-4turkpop.yayin.com.tr/4turkpop/4turkpop/playlist.m3u8
 
 
 
@@ -56,9 +64,9 @@ https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8
 
 # ⚽ İDMAN
 #EXTINF:-1 group-title="⚽ İdman",CBC Sport
-http://erlyvideo.izone.az:80/cbcsporthd/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/LVFGLXHUW45A8PBECGUURD6K/2193/index.m3u8
 #EXTINF:-1 group-title="⚽ İdman",İdman Azərbaycan
-http://flussonic.izone.az:80/idmanaz/index.m3u8
+http://sewv654wfcsdwfi87fwvgbngh.siauliairsavlt.pw/iptv/LVFGLXHUW45A8PBECGUURD6K/6840/index.m3u8
 
 # 👶 UŞAQ
 #EXTINF:-1 tvg-id="ext" tvg-name="Günəş ARB" group-title="👶 Uşaq",Günəş ARB
@@ -81,7 +89,7 @@ http://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8
 #EXTINF:-1 tvg-id="KanalD.tr" group-title="⭐ Əsas",Kanal D HD
 http://live.duhnet.tv/S2/HLS_LIVE/kanalddainp/playlist.m3u8
 #EXTINF:-1 tvg-id="KanalD.tr" group-title="⭐ Əsas",NOW TV (720p)
-http://xbyte.lxi.be/vavo.php?ID=919108696
+http://176.65.153.35:6002/play/a016/index.m3u8
 #EXTINF:-1 tvg-name="SHOW TV" group-title="⭐ Əsas",SHOW TV HD
 https://ciner.daioncdn.net/showtv/showtv.m3u8?ce=3&app=4bc856ef-4c68-4a94-bc87-37dfaaa66558
 #EXTINF:-1 tvg-name="STAR TV" group-title="⭐ Əsas",STAR TV HD
@@ -154,9 +162,9 @@ https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago_cocuk/minikago_cocuk_48
 #EXTINF:-1 tvg-logo="https://i.ibb.co/R2Zgy7F/minikago.png" group-title="👶 Uşaq",MİNİKA GO
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/minikago/minikago_480p.m3u8
 #EXTINF:-1 tvg-logo="https://i.ibb.co/YjkMYbF/trtcocuk21a.png" group-title="👶 Uşaq",TRT ÇOCUK
-https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
+https://tv-trtcocuk.medya.trt.com.tr/master_1440.m3u8
 #EXTINF:-1 tvg-id="ext" tvg-name="TRT COCUK DIYANET" group-title="👶 Uşaq",TRT COCUK DIYANET
-https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_720.m3u8
+https://tv-trtdiyanetcocuk.medya.trt.com.tr/master_1440.m3u8
 #EXTINF:-1 tvg-id="ext" tvg-name="TRT COCUK DIYANET" group-title="👶 Uşaq",Cartoon Network Turkiye
 http://flussonic.izone.az:80/cartoonnetworkturk/index.m3u8
 #EXTINF:-1 tvg-id="ext" tvg-name="CAILLOU" group-title="👶 Uşaq",CAILLOU
@@ -165,8 +173,6 @@ https://catcast.ismailturret.workers.dev/fanatikkidscaillou.m3u8
 # 🧠 SƏNƏDLİ
 #EXTINF:-1 tvg-id="DMAX TR" group-title="🧠 Sənədli", DMAX TR
 http://flussonic.izone.az:80/ntvsport/index.m3u8
-#EXTINF:-1 tvg-id="Ed Stafford" group-title="🧠 Sənədli",4K TR: DISCOVERY CHANNEL HD (1)
-https://live.uspeh.my/8076/video.m3u8?token=CnzFfhGywnYLtwQr
 #EXTINF:-1 tvg-id="Ed Stafford" group-title="🧠 Sənədli",Ed Stafford
 https://catcast.ismailturret.workers.dev/fanatikprimeEdStafford.m3u8
 
@@ -330,6 +336,8 @@ https://live.uspeh.my/8080/video.m3u8?token=CnzFfhGywnYLtwQr
 http://vipl.one/hls/28u6ktvdax/169.m3u8
 #EXTINF:-1 tvg-id="TLC" group-title="🧠 Sənədli",Живая Планета
 http://flussonic.izone.az:80/jivayaplaneta/index.m3u8
+#EXTINF:-1 tvg-id="Ed Stafford" group-title="🧠 Sənədli",DISCOVERY CHANNEL HD (1)
+https://live.uspeh.my/8076/video.m3u8?token=CnzFfhGywnYLtwQr
 
 # ==================================================
 # QEYD
