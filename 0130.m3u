@@ -309,7 +309,7 @@ http://109.205.166.68/2712/match_futbol_2/index3.m3u8?st=jZDkhPwrilakQINreN0w2w&
 #EXTINF:-1 group-title="⚽ İdman",Футбол 3
 http://109.205.166.68/2712/match_futbol_3/index3.m3u8?st=jZDkhPwrilakQINreN0w2w&e=1652674806
 #EXTINF:-1 group-title="⚽ İdman",Viju+ Sport
-https://live.uspeh.my/8015/video.m3u8?token=CnzFfhGywnYLtwQr
+http://tv.ttk.mx:9187
 #EXTINF:-1 group-title="⚽ İdman",ТВ Спорт HD
 https://rpn3.bozztv.com/dvrfl07/ushba46/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="⚽ İdman",Матч TV
