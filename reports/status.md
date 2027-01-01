@@ -1,6 +1,6 @@
 # Playlist statusu
 
-Son yoxlama: **2026-12-31 21:18 UTC**
+Son yoxlama: **2027-01-01 10:52 UTC**
 
 - Cəmi: **134**  
 - İşləyir: **60**  
@@ -18,4 +18,4 @@ Son yoxlama: **2026-12-31 21:18 UTC**
 
 ## Gözləmədə (növbəti yoxlamada yenə işləməsə əvəz olunacaq)
 
-- Hollywood — ConnectionError
+- DISCOVERY CHANNEL HD (1) — HTTP 403
